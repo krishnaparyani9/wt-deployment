@@ -12,4 +12,4 @@ services:
       - key: MONGODB_URI
         sync: false
       - key: FRONTEND_URL
-        value: http://localhost:5173
+        value: https://wt-deployment-nor1.vercel.app

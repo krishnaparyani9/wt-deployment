@@ -26,8 +26,8 @@ The production setup uses MongoDB Atlas for the database, Render for the Express
 
 ## 4. Allow the deployed frontend
 
-1. In the Render service environment, set `FRONTEND_URL` to the exact Vercel production origin, for example `https://atlas-crm.vercel.app` (no trailing slash).
-2. Save the environment change and let Render redeploy.
-3. Open the Vercel site, create a test record, reload the page, and confirm the record remains. Verify the Render health endpoint reports MongoDB as connected.
+The API allows these production origins: `https://paryaniteacompany.in`, `https://www.paryaniteacompany.in`, and `https://wt-deployment-nor1.vercel.app`. Keep `FRONTEND_URL` set to the exact Vercel production origin (no trailing slash) in the Render service environment; this preserves support for a separately configured frontend origin. Local development origins remain allowed by the API.
+
+After changing Render environment settings, save and redeploy the service. Open the frontend, create a test record, reload the page, and confirm the record remains. Verify the Render health endpoint reports MongoDB as connected.
 
 For local development, `backend/.env` is not committed. Use `backend/.env.example` as a template. Keep real database credentials in Render's environment settings and local ignored `.env` files only.
